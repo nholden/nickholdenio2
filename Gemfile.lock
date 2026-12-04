@@ -119,7 +119,7 @@ GEM
     parslet (2.0.0)
     prism (2.1.0)
     public_suffix (7.1.0)
-    rack (3.2.8)
+    rack (3.2.9)
     rack-livereload (0.3.17)
       rack
     rackup (2.3.1)
